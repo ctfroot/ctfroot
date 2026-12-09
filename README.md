@@ -8,9 +8,11 @@ CTFROOT
 
 About Me
 
-Hello! I'm CTFROOT.
+Hello, I'm CTFROOT.
 
-I'm interested in cybersecurity, ethical hacking, Linux systems and software development.
+I've been interested in cybersecurity and software development since December 12, 2025.
+
+I'm passionate about exploring technology, learning new programming languages, cybersecurity research and building software.
 
 - 🔐 Cybersecurity & Ethical Hacking
 - 🦀 Rust development
